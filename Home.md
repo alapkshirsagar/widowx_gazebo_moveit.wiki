@@ -1,6 +1,6 @@
 Welcome to the widowx_gazebo_moveit wiki!
 
-Here we provide instructions to run the gazebo simulation of WidowX Mark-II arm.
+Here we provide instructions to run the Gazebo simulation of WidowX Mark-II arm.
 
 First, create a new catkin workspace and clone the github repository:
 
@@ -16,9 +16,16 @@ First, create a new catkin workspace and clone the github repository:
 
 `source devel/setup.bash`
 
-The repository contains 
+We provide a launch file widowx_arm_gazebo.launch in the widowx_gazebo package to start all the required nodes. You can launch this file with this command:
 
-roslaunch widowx_gazebo widowx_arm_gazebo.launch
+`roslaunch widowx_gazebo widowx_arm_gazebo.launch`
+
+You should see two windows pop-up, one with the WidowX Mark-II model in Gazebo and the other Rviz MoveIt plugin.
+
+
+
+You can check MoveIt and Gazebo connection by planning a motion. To do this, move the arm using the interactive markers. Then go to 'Planning' tab in the Rviz plugin and select 'Plan and Execute'. This will generate a motion plan from robot's start pose to the end pose and the motion plan will be executed by the Gazebo model.
+ 
 
 
 
