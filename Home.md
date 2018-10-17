@@ -26,6 +26,7 @@ You should see two windows pop-up, one with the WidowX Mark-II model in Gazebo a
 
 You can check MoveIt and Gazebo connection by planning a motion. To do this, move the arm using the interactive markers. Then go to 'Planning' tab in the Rviz plugin and select 'Plan and Execute'. This will generate a motion plan from robot's start pose to the end pose and the motion plan will be executed by the Gazebo model.
  
-
+### Pick-place Action
+widowx_block_manipulation package provides an action server for pick and place motion with the WidowX arm. This action server communicates with MoveIt and commands the arm to pick and place a block. 
 
 
