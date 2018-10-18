@@ -7,6 +7,7 @@ Pre-requisites:
 2. Install MoveIt by following instructions from here: https://moveit.ros.org/install/
 3. Install Arbotix controllers:
 `sudo apt-get install ros-indigo-arbotix`
+4. Install ROS Control by following instructions from here: http://wiki.ros.org/ros_control#Install
 
 First, create a new catkin workspace and clone the github repository:
 
