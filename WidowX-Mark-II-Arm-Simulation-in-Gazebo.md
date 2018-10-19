@@ -3,11 +3,11 @@ Welcome to the widowx_gazebo_moveit wiki!
 Here we provide instructions to run the Gazebo simulation of WidowX Mark-II arm and control it using MoveIt.
 
 Pre-requisites:
-1. Install ROS-Indigo by following instructions from here: http://wiki.ros.org/indigo/Installation/Ubuntu
-2. Install MoveIt by following instructions from here: https://moveit.ros.org/install/
+1. Install ROS-Indigo by following instructions from [here](http://wiki.ros.org/indigo/Installation/Ubuntu)
+2. Install MoveIt by following instructions from [here](https://moveit.ros.org/install/) 
 3. Install Arbotix controllers:
 `sudo apt-get install ros-indigo-arbotix`
-4. Install ROS Control by following instructions from here: http://wiki.ros.org/ros_control#Install
+4. Install ROS Control by following instructions from [here](http://wiki.ros.org/ros_control#Install)
 5. Install Gazebo ROS Control:
 sudo apt-get install ros-indigo-gazebo-ros-control
 
