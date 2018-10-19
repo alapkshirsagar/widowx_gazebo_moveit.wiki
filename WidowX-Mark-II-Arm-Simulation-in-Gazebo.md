@@ -1,6 +1,6 @@
 Welcome to the widowx_gazebo_moveit wiki!
 
-Here we provide instructions to run the Gazebo simulation of WidowX Mark-II arm.
+Here we provide instructions to run the Gazebo simulation of WidowX Mark-II arm and control it using MoveIt.
 
 Pre-requisites:
 1. Install ROS-Indigo by following instructions from here: http://wiki.ros.org/indigo/Installation/Ubuntu
@@ -40,6 +40,5 @@ You can check MoveIt and Gazebo connection by planning a motion. To do this, mov
  
 ### Pick-place Action
 widowx_block_manipulation package provides an action server (See widowx_block_manipulation/src/pick_and_place_action_server.cpp and widowx_block_manipulation/action/PickAndPlace.action) for pick-and-place motion with the WidowX arm. This action server communicates with MoveIt and commands the arm in Gazebo. This action can be used by writing a ROS actionlib client (tutorial: http://wiki.ros.org/actionlib_tutorials/Tutorials/Writing%20a%20Simple%20Action%20Client%20%28Python%29)
-
 
 
