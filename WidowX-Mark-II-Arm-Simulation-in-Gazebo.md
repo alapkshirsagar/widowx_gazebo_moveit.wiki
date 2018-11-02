@@ -9,7 +9,7 @@ Pre-requisites:
 `sudo apt-get install ros-indigo-arbotix`
 4. Install ROS Control by following instructions from [here](http://wiki.ros.org/ros_control#Install)
 5. Install Gazebo ROS Control:
-sudo apt-get install ros-indigo-gazebo-ros-control
+`sudo apt-get install ros-indigo-gazebo-ros-control`
 
 First, create a new catkin workspace and clone the github repository:
 
