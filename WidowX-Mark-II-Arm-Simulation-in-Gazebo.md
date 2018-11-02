@@ -45,3 +45,12 @@ To start the action server, run:
 `rosrun widowx_block_manipulation pick_and_place_action_server`
 
 This action server communicates with MoveIt and commands the arm in Gazebo. This action can be used by writing a ROS actionlib client (tutorial [here](http://wiki.ros.org/actionlib_tutorials/Tutorials/Writing%20a%20Simple%20Action%20Client%20%28Python%29))
+
+
+## Frequently Encountered Errors
+1. Multiple Gazebo warnings: "Waited 1seconds for namespaces" followed by Gazebo error: "No namespace found"
+Solution: Please refer to https://answers.ros.org/question/199401/problem-with-indigo-and-gazebo-22/
+ 
+`sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu trusty main" > /etc/apt/sources.list.d/gazebo-latest.list'
+wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -`
+
