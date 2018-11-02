@@ -48,9 +48,10 @@ This action server communicates with MoveIt and commands the arm in Gazebo. This
 
 
 ## Frequently Encountered Errors
+
 1. Multiple Gazebo warnings: "Waited 1seconds for namespaces" followed by Gazebo error: "No namespace found"
-Solution: Please refer to https://answers.ros.org/question/199401/problem-with-indigo-and-gazebo-22/
- 
+
+Solution: Please refer to https://answers.ros.org/question/199401/problem-with-indigo-and-gazebo-22/ 
 `sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu trusty main" > /etc/apt/sources.list.d/gazebo-latest.list'
 wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -`
 
