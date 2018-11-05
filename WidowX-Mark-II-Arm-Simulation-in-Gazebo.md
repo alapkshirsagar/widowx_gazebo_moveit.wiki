@@ -54,9 +54,11 @@ This action server communicates with MoveIt and commands the arm in Gazebo. This
 Solution: Please refer to https://answers.ros.org/question/199401/problem-with-indigo-and-gazebo-22/ 
 
 - VMware: vmw_ioctl_command error Invalid argument.
+
 Solution: Please refer to http://answers.gazebosim.org/question/13214/virtual-machine-not-launching-gazebo/
 
 - c++ internal compiler error: Killed (program cc1plus)
+
 Solution: Allot 4GB RAM to your Ubuntu in virtual machine. 
 
 
