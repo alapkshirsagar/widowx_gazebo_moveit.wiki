@@ -46,6 +46,8 @@ To start the action server, run:
 
 This action server communicates with MoveIt and commands the arm in Gazebo. This action can be used by writing a ROS actionlib client (tutorial [here](http://wiki.ros.org/actionlib_tutorials/Tutorials/Writing%20a%20Simple%20Action%20Client%20%28Python%29))
 
+## Getting block positions
+Gazebo publishes the states of all the links on this topic `gazebo/link_states` 
 
 ## Frequently Encountered Errors
 
