@@ -25,7 +25,7 @@ First, create a new catkin workspace and clone the github repository:
 
 `source devel/setup.bash`
 
-Copy _widowx_gazebo_moveit/widowx_gazebo/world/green_block/_ and _widowx_gazebo_moveit/widowx_gazebo/world/red_block_ to _/home/**your-username**/.gazebo/models/_  (
+Copy _widowx_gazebo_moveit/widowx_gazebo/world/green_block/_ and _widowx_gazebo_moveit/widowx_gazebo/world/red_block_ to _/home/**your-username**/.gazebo/models/_  ('.gazebo' is a hidden folder. To view hidden folders in Ubuntu, use 'ctrl+H' or enable 'Show hidden files' from 'View' menu.)
 
 
 We provide a launch file widowx_arm_gazebo.launch in the widowx_gazebo package to start all the required nodes. You can launch this file with this command:
