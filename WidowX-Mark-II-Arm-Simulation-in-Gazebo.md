@@ -54,6 +54,7 @@ Gazebo publishes the states of all the links on this topic `gazebo/link_states`
 - Multiple Gazebo warnings: "Waited 1seconds for namespaces" followed by Gazebo error: "No namespace found"
 
 Solution: Please refer to https://answers.ros.org/question/199401/problem-with-indigo-and-gazebo-22/ 
+To update Ubuntu: run `sudo apt-get update` and `sudo apt-get upgrade`
 
 - VMware: vmw_ioctl_command error Invalid argument.
 
