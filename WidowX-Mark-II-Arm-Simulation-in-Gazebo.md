@@ -1,6 +1,8 @@
 Welcome to the widowx_gazebo_moveit wiki!
 
 Here we provide instructions to run the Gazebo simulation of WidowX Mark-II arm and control it using MoveIt.
+* Master branch of this repository works on ROS Melodic.
+* For ROS Indigo and Kinetic use "indigo" branch.
 
 Pre-requisites:
 1. Install ROS-Indigo by following instructions from [here](http://wiki.ros.org/indigo/Installation/Ubuntu)
