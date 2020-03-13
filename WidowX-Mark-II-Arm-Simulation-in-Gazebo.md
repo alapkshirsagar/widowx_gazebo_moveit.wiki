@@ -64,6 +64,6 @@ Solution: Please refer to http://answers.gazebosim.org/question/13214/virtual-ma
 
 - c++ internal compiler error: Killed (program cc1plus)
 
-Solution: Allot 4GB RAM to your Ubuntu in virtual machine. 
+Solution: Allocate 4GB RAM to your Ubuntu in virtual machine. 
 
 
