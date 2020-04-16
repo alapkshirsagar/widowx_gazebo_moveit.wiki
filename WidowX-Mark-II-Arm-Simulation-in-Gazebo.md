@@ -66,4 +66,6 @@ Solution: Please refer to http://answers.gazebosim.org/question/13214/virtual-ma
 
 Solution: Allocate 4GB RAM to your Ubuntu in virtual machine. 
 
+- /opt/ros/kinetic/lib/libresource_retriever.so:_ undefined reference to `curl_easy_setopt@CURL_OPENSSL_3'
+Solution: Add ``resource_retriever'' to find_package in CMakeLists.txt. Add ``resource_retriever'' to package.xml build and run dependencies.
 
